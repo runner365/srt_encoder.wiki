@@ -5,7 +5,7 @@ wget https://johnvansickle.com/ffmpeg/release-source/libx264-git.tar.xz <br/>
 xz -d libx264-git.tar.xz <br/>
 tar -xvf libx264-git.tar <br/>
 cd ./libx264-git <br/>
-./configure <br/>
+./configure --disable-asm <br/>
 make -j 2 <br/>
 make install <br/>
 
