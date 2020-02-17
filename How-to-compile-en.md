@@ -1,5 +1,5 @@
-## 如何编译
-依赖ffmpeg动态库，libsrt, libx264, lib265, libfdk_aac等。
+## How to compile
+The ffmpeg depends on libsrt, libx264, lib265, libfdk_aac.
 ### libx264
 wget https://johnvansickle.com/ffmpeg/release-source/libx264-git.tar.xz <br/>
 xz -d libx264-git.tar.xz <br/>
@@ -45,8 +45,3 @@ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig <br/>
 ./configure --target-os=linux --arch=x86_64 --enable-cross-compile --disable-avdevice --disable-doc --disable-devices --disable-ffplay --enable-libfdk-aac --enable-libx264 --enable-libx265 --enable-libsrt  --enable-nonfree --disable-asm --enable-gpl --pkgconfigdir=/usr/local/lib/pkgconfig --enable-shared <br/>
 make -j 2 <br/>
 make install
-
-### srt_encoder
-cp lib/linux/libenc.so /usr/local/lib <br/>
-ln /usr/local/lib/libenc.so /lib64/libenc.so <br/>
-make根目下的Makefile即可 </br>
