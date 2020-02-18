@@ -1,16 +1,14 @@
-## How to compile
-The ffmpeg depends on libsrt, libx264, lib265, libfdk_aac.
 ### libx264
 wget https://johnvansickle.com/ffmpeg/release-source/libx264-git.tar.xz <br/>
 xz -d libx264-git.tar.xz <br/>
 tar -xvf libx264-git.tar <br/>
 cd ./libx264-git <br/>
-./configure <br/>
+./configure --disable-asm <br/>
 make -j 2 <br/>
 make install <br/>
 
 ### libx265
-yum install cmake
+yum install cmake <br/>
 wget https://johnvansickle.com/ffmpeg/release-source/libx265-git.tar.xz  <br/>
 xz -d libx265-git.tar.xz <br/>
 tar -xvf libx265-git.tar  <br/>
